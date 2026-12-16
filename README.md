@@ -138,8 +138,9 @@ Utilizo Kiro como apoyo durante el desarrollo y reviso sus resultados.
 ## Actividad reciente
 
 <!--RECENT_ACTIVITY:start-->
-- Actualicé código en [CamilaMarin/Proyecto-IA-Skillnest](https://github.com/CamilaMarin/Proyecto-IA-Skillnest).
 - Abrí una pull request en [CamilaMarin/Proyecto-IA-Skillnest](https://github.com/CamilaMarin/Proyecto-IA-Skillnest).
+- Publiqué una versión de [CamilaMarin/Proyecto-IA-Skillnest](https://github.com/CamilaMarin/Proyecto-IA-Skillnest).
+- Actualicé código en [CamilaMarin/Proyecto-IA-Skillnest](https://github.com/CamilaMarin/Proyecto-IA-Skillnest).
 <!--RECENT_ACTIVITY:end-->
 
 </details>
